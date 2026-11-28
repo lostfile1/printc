@@ -10,6 +10,6 @@ int main (void) {
  }
  printf("let people use what they want to and let them be\n");
  printf("everything sucks in its own way if it works with out blowing up or leaking anything\n");
- printf("thats all that matters\n");
+ printf("in the end thats all that matters\n");
  return 0;
 }
