@@ -8,6 +8,6 @@ int main (void) {
    printf("%d\n", I);
   i++;
  }
- printf("let people use what they want to\n");
+ printf("let people use what they want to and let them be\n");
  return 0;
 }
