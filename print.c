@@ -4,7 +4,7 @@ int main (void) {
  int i = 0;
  printf("have a fun time fighting over bracing before reading a single line of logic\n");
  printf("nobody really cares about c lang unless it has to do with embedded systems\n");
- while ( I < 4){
+ while ( i < 4){
    printf("%d\n", I);
   i++;
  }
