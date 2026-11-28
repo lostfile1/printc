@@ -9,6 +9,6 @@ int main (void) {
   i++;
  }
  printf("let people use what they want to and let them be\n");
- printf("everything sucks in its own way\n);
+ printf("everything sucks in its own way\n");
  return 0;
 }
