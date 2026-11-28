@@ -3,5 +3,9 @@
 int main (void) {
  printf("have a fun time fighting over bracing before reading a single line of logic\n");
  printf("nobody really cares about c lang unless it has to do with embedded systems\n");
+ int I = 0;
+ while ( I < 0){
+   printf("%d\n", I);
+  i++;
  return 0;
 }
